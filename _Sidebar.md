@@ -3,7 +3,7 @@
 </a>
 
 <a href="https://play.google.com/store/music/album/Rom_Com_Astronaut?id=B7kp752lo5yaciehtvxhgq7x5fe&utm_source=global_co&utm_medium=prtnr&utm_content=Mar2515&utm_campaign=PartBadge&pcampaignid=MKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1">
-  <img style="display:inline-block;overflow:hidden;width:130px;" alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png"/>
+  <img style="display:inline-block;overflow:hidden;width:110px;margin-left:10px;" alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png"/>
 </a>
 
 <a href="http://amzn.to/2avOt8x">
